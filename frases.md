@@ -29,18 +29,33 @@ This is the basic order. In English it almost never moves, and the subject is ne
 | We | need | more time. |
 | It | is | important. *(never "Is important")* |
 
-### 2. The 5 W's + How — What to Say
+### 2. The 5 W's + How — Building a Sentence in Order
 
-They aren't a word order: they're questions so you never run out of things to say. When you tell a story, answer them one by one, and each answer is a sentence.
+The 5 W's + How give you the order of an English sentence. Each question fills one part of the sentence, always in this sequence: **Who → What → How → Where → When → Why**.
 
-| Question | Meaning | Example answer |
+| Order | Question | Meaning | Part of the sentence | Example |
+| --- | --- | --- | --- | --- |
+| 1 | Who? | Quién | Subject: who does it | **The sales team** |
+| 2 | What? | Qué hace | Verb: the action | **met** |
+| 3 | How? | Cómo | Manner | **in person** |
+| 4 | Where? | Dónde | Place | **in the main office** |
+| 5 | When? | Cuándo | Time | **yesterday afternoon** |
+| 6 | Why? | Por qué / para qué | Reason or purpose | **because sales dropped** |
+
+All together: **The sales team met in person in the main office yesterday afternoon because sales dropped.**
+
+**How it connects to SVO.** The S is the **Who** and the V is the **What**. The O part, the rest of the sentence, is **How, Where, When and Why**: you can use all four, or only one of them. Whichever ones you use, keep them in this order: How → Where → When → Why.
+
+| S (Who) | V (What) | O (How / Where / When / Why) |
 | --- | --- | --- |
-| Who? | Quién | **The sales team** had a meeting. |
-| What? | Qué | We talked about **the new prices**. |
-| When? | Cuándo | It was **yesterday afternoon**. |
-| Where? | Dónde | We met **in the main office**. |
-| Why? | Por qué | We met **because sales dropped**. |
-| How? | Cómo | We decided **by voting**. |
+| The sales team | met | in person in the main office yesterday afternoon because sales dropped. *(all four)* |
+| The sales team | met | in person. *(only How)* |
+| The sales team | met | in the main office. *(only Where)* |
+| The sales team | met | yesterday afternoon. *(only When)* |
+| The sales team | met | because sales dropped. *(only Why)* |
+| The sales team | met | in the main office yesterday afternoon. *(Where + When, in order)* |
+
+Tip: when the action has a thing (send **the report**), the thing stays with the verb as part of the What: **I** / **sent the report** / **by email** / **to the client** / **yesterday** / **because he asked for it**.
 
 ### 3. Affirmative and Negative — S + A + V + O + P + T
 
