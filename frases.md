@@ -29,9 +29,9 @@ This is the basic order. In English it almost never moves, and the subject is ne
 | We | need | more time. |
 | It | is | important. *(never "Is important")* |
 
-### 2. The 5 W's + How — Building a Sentence in Order
+### 2. The 5 W's — Building a Sentence in Order
 
-The 5 W's + How give you the order of an English sentence. Each question fills one part of the sentence, always in this sequence: **Who → What → How → Where → When → Why**.
+The 5 W's give you the order of an English sentence. Each question fills one part of the sentence, always in this sequence: **Who → What → How → Where → When → Why**.
 
 | Order | Question | Meaning | Part of the sentence | Example |
 | --- | --- | --- | --- | --- |
@@ -823,7 +823,7 @@ This follows the same order as your book: each day you work on one pattern in tw
 
 1. **Listen and repeat (3 min).** Read each pair out loud 3 times, in full, with rhythm. If you can, record yourself and listen back.
 2. **Switch forms (4 min).** Cover the perfect column, say the simple form and switch it to the perfect without thinking. Then the other way around.
-3. **Make it yours (5 min).** Say 5 sentences about your own work using the pattern of the day. Use the 5 W's as a trigger: Who did it? What happened? When? Where? Why?
+3. **Make it yours (5 min).** Say 5 sentences about your own work using the pattern of the day. Use the 5 W's as a trigger, in order: Who did it? What happened? How? Where? When? Why?
 4. **Use it today (3 min).** Put one phrase of the day into a real email, meeting, or message.
 
 In fast speech, *have* almost disappears: should have → *shoulda*, could have → *coulda*, would have → *woulda*, must have → *musta*, will have → *will'v*. Imitate that sound; that's how it sounds natural.
